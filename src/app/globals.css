@@ -1,0 +1,348 @@
+/* Hallmark · custom direction "International": Swiss grid, Helvetica, the logo's meridian arc and route line · brand colours from the client brief */
+@import "tailwindcss";
+
+@theme {
+  --color-charcoal: #24242a;
+  --color-ink: #17171d;
+  --color-coral: #e87982;
+  --color-coral-deep: #a8313f;
+  --color-paper: #f5f1f0;
+  --color-grey: #a7a3a5;
+  --color-slate: #55525a;
+
+  --font-sans: "Helvetica Neue", Helvetica, "TeX Gyre Heros", "Nimbus Sans", Arial, sans-serif;
+
+  --ease-glide: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+  }
+  html {
+    scroll-padding-top: 6rem;
+    background: var(--color-ink);
+  }
+  body {
+    background: var(--color-paper);
+    color: var(--color-charcoal);
+    font-family: var(--font-sans);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    overflow-wrap: break-word;
+    min-width: 0;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-coral);
+    outline-offset: 3px;
+  }
+  ::selection {
+    background: var(--color-coral);
+    color: var(--color-ink);
+  }
+}
+
+@layer components {
+  .shell {
+    width: min(100% - 2.5rem, 82rem);
+    margin-inline: auto;
+  }
+  .section {
+    padding-block: clamp(4.5rem, 10vw, 9rem);
+  }
+
+  /* Type */
+  .display {
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: -0.035em;
+    line-height: 0.95;
+  }
+  .h-xl {
+    font-size: clamp(2.35rem, 6.4vw, 5.75rem);
+  }
+  .h-lg {
+    font-size: clamp(2rem, 4.6vw, 4rem);
+  }
+  .h-md {
+    font-size: clamp(1.25rem, 2vw, 1.7rem);
+    letter-spacing: -0.02em;
+    line-height: 1.08;
+  }
+  .lead {
+    font-size: clamp(1.1rem, 1.5vw, 1.35rem);
+    line-height: 1.6;
+  }
+
+  /* Buttons */
+  .btn {
+    position: relative;
+    isolation: isolate;
+    display: inline-flex;
+    min-height: 3.25rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    overflow: hidden;
+    border: 1.5px solid var(--color-coral);
+    padding: 0 1.6rem;
+    background: var(--color-coral);
+    color: var(--color-ink);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition:
+      color 0.35s var(--ease-glide),
+      border-color 0.35s var(--ease-glide),
+      transform 0.2s var(--ease-glide);
+  }
+  .btn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--color-paper);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.45s var(--ease-glide);
+  }
+  .btn:hover::before {
+    transform: scaleX(1);
+  }
+  .btn:hover {
+    border-color: var(--color-paper);
+  }
+  .btn:active {
+    transform: translateY(1px);
+  }
+  .btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+  .btn-ghost {
+    background: transparent;
+    border-color: currentColor;
+    color: inherit;
+  }
+  .btn-ghost::before {
+    background: var(--color-coral);
+  }
+  .btn-ghost:hover {
+    color: var(--color-ink);
+    border-color: var(--color-coral);
+  }
+  .btn-dark {
+    background: var(--color-ink);
+    border-color: var(--color-ink);
+    color: var(--color-paper);
+  }
+  .btn-dark:hover {
+    color: var(--color-ink);
+    border-color: var(--color-paper);
+  }
+
+  .link {
+    background: linear-gradient(currentColor, currentColor) left bottom / 100% 1px no-repeat;
+    padding-bottom: 2px;
+    transition: color 0.2s;
+  }
+  .link:hover {
+    color: var(--color-coral);
+  }
+
+  /* Navigation */
+  .nav-link {
+    position: relative;
+    padding-block: 0.5rem;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .nav-link::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0 0;
+    height: 2px;
+    background: var(--color-coral);
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.35s var(--ease-glide);
+  }
+  .nav-link:hover::after,
+  .nav-link[aria-current="page"]::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+
+  /* Ruled rows and tiles */
+  .row {
+    position: relative;
+    border-top: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+  }
+  .row::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: -1px;
+    height: 2px;
+    background: var(--color-coral);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.6s var(--ease-glide);
+  }
+  .row:hover::before {
+    transform: scaleX(1);
+  }
+  .tile {
+    position: relative;
+    isolation: isolate;
+    transition: color 0.4s var(--ease-glide);
+  }
+  .tile::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--color-coral);
+    transform: scaleY(0);
+    transform-origin: bottom;
+    transition: transform 0.55s var(--ease-glide);
+  }
+  .tile:hover {
+    color: var(--color-ink);
+  }
+  .tile:hover::before {
+    transform: scaleY(1);
+  }
+
+  /* Forms */
+  .field {
+    display: grid;
+    gap: 0.4rem;
+    font-size: 0.9rem;
+    font-weight: 700;
+  }
+  .input {
+    width: 100%;
+    min-height: 3.25rem;
+    border: 0;
+    border-bottom: 1.5px solid color-mix(in srgb, currentColor 35%, transparent);
+    background: color-mix(in srgb, currentColor 5%, transparent);
+    padding: 0.75rem 0.9rem;
+    font-size: 1rem;
+    font-weight: 400;
+    color: inherit;
+    transition: border-color 0.25s;
+  }
+  .input:hover,
+  .input:focus {
+    border-bottom-color: var(--color-coral);
+  }
+  .input option {
+    color: var(--color-charcoal);
+  }
+  .input[aria-invalid="true"] {
+    border-bottom-color: var(--color-coral-deep);
+  }
+}
+
+/* Entrance and ambient motion: CSS only, so it never waits for JavaScript */
+@keyframes line-up {
+  from {
+    transform: translateY(105%);
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+}
+@keyframes draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+@keyframes slide {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes ping-ring {
+  from {
+    opacity: 0.8;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(3.4);
+  }
+}
+
+.mask {
+  display: block;
+  overflow: hidden;
+  padding-block: 0.06em;
+  margin-block: -0.06em;
+}
+.mask > span {
+  display: block;
+  animation: line-up 1s var(--ease-glide) both;
+}
+.rise {
+  animation: rise 0.9s var(--ease-glide) both;
+}
+.arc {
+  stroke-dasharray: 1;
+  animation: draw 2.2s var(--ease-glide) 0.3s both;
+}
+.ticker {
+  display: flex;
+  width: max-content;
+  animation: slide 38s linear infinite;
+}
+.ping {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: ping-ring 2.4s ease-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  html,
+  body {
+    background: white;
+  }
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+}
