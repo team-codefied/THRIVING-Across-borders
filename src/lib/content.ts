@@ -47,3 +47,16 @@ export const topics = [
   { title: "Resilience and personal strengths", text: "Recognising the capabilities that help people navigate change." },
   { title: "Human leadership in an AI world", text: "Why judgement, empathy and experience continue to matter as technology evolves." },
 ];
+
+/* Drafted from the content brief. Needs the author's approval; replace with the official release if there is one. */
+export const pressRelease = {
+  headline: "Thriving Across Borders: a memoir of resilience, reinvention and a life built across cultures",
+  summary:
+    "Technology executive and entrepreneur Jess Banuelos Nair traces her journey from apartheid-era Durban to an international life and career.",
+  body: [
+    "What does it take to build a successful life across countries, cultures and continents without losing sight of who you are? That question sits at the heart of Thriving Across Borders, a deeply personal leadership memoir by Jess Banuelos Nair, published by Authors Crew.",
+    ...bookDescription,
+    "The story unfolds in four parts: Growing Up in South Africa; Finding My Voice Across Borders; Motherhood and Meaning; and New Roots, Wider Responsibility.",
+    "Thriving Across Borders is for professionals building international careers, women navigating leadership and personal ambition, expatriates creating a life away from home, parents balancing competing priorities, entrepreneurs embracing change and readers who enjoy reflective memoirs about identity, resilience and growth.",
+  ],
+};

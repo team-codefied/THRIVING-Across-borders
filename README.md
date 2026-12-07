@@ -13,7 +13,7 @@ Next.js 16, React 19, TypeScript, Tailwind CSS v4, Framer Motion, Lucide, Resend
    site URL, Resend key, sender and recipient, Search Console token.
 3. In Resend, verify the sending domain. Then test the contact form and mailing list.
 4. Submit `https://<domain>/sitemap.xml` in Google Search Console.
-5. Replace the files in `public/press/` with the original full-resolution photographs and cover.
+5. Have the author approve the press release (`pressRelease` in `src/lib/content.ts`).
 6. Have the author approve all copy and the Privacy Policy.
 
 ## Font

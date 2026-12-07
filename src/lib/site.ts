@@ -37,9 +37,8 @@ export const retailers: { label: string; url: string }[] = [];
 /** Approved endorsements only, in the endorser's exact wording. */
 export const endorsements: { quote: string; name: string; role: string }[] = [];
 
-/** Confirmed press coverage and releases only. */
+/** Confirmed press coverage only. */
 export const coverage: { title: string; outlet: string; url: string }[] = [];
-export const pressReleases: { title: string; date: string; url: string }[] = [];
 
 /** Optional excerpt (one string per paragraph). The section stays hidden while empty. */
 export const excerpt: string[] = [];
