@@ -25,10 +25,10 @@ export const nav = [
 ] as const;
 
 /** Add the official profile URLs when supplied. */
-export const socials: { platform: "linkedin" | "instagram" | "facebook"; label: string; url: string }[] = [
-  { platform: "linkedin", label: "LinkedIn", url: "" },
-  { platform: "instagram", label: "Instagram", url: "" },
+export const socials: { platform: "facebook" | "instagram" | "twitter"; label: string; url: string }[] = [
   { platform: "facebook", label: "Facebook", url: "" },
+  { platform: "instagram", label: "Instagram", url: "" },
+  { platform: "twitter", label: "X (Twitter)", url: "" },
 ];
 
 /** Add confirmed retailer links, e.g. { label: "Buy on Amazon", url: "https://..." } */
