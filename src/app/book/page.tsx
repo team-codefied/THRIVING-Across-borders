@@ -16,7 +16,7 @@ export const metadata = pageMeta({
 });
 
 const readers = [
-  "Professionals building international careers",
+  "Professionals building their careers, at home and abroad",
   "Women navigating leadership and personal ambition",
   "Expatriates creating a life away from home",
   "Parents balancing competing priorities",

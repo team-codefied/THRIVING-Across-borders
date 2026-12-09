@@ -39,7 +39,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                 "@id": personId,
                 name: site.name,
                 url: `${site.url}/about`,
-                image: `${site.url}/images/portrait-black.jpg`,
+                image: `${site.url}/images/portrait-white.jpg`,
                 jobTitle: ["Technology executive", "Author", "Entrepreneur"],
                 worksFor: { "@type": "Organization", name: "Accenture" },
                 alumniOf: { "@type": "CollegeOrUniversity", name: "Durban University of Technology" },

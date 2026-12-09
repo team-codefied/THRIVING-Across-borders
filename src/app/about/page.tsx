@@ -8,7 +8,7 @@ import { site } from "@/lib/site";
 export const metadata = pageMeta({
   title: "About Jess: an international journey",
   description:
-    "Jess Banuelos Nair is an international business leader, technology executive, entrepreneur and author, born in Durban and shaped by life across countries and cultures.",
+    "Jess Banuelos Nair is an international business leader, technology executive, entrepreneur and author, born in Durban, South Africa, and shaped by life across countries, cultures and personal boundaries.",
   path: "/about",
 });
 
@@ -29,9 +29,9 @@ const journey = [
     text: "Life in a new setting contributed to Jess's reflections on wellbeing, work and the importance of making room for life beyond professional responsibilities.",
   },
   {
-    kicker: "Spain and the wider European journey",
+    kicker: "The wider European journey",
     title: "New roots, wider responsibility",
-    text: "Building a home in Spain while continuing to work across international teams deepened her understanding of belonging, leadership and identity.",
+    text: "Building a home in Europe while continuing to work across international teams deepened her understanding of belonging, leadership and identity.",
   },
 ];
 
@@ -88,18 +88,24 @@ export default function About() {
             <h2 className="display h-lg">Professional experience</h2>
             <p className="lead mt-7 text-slate">
               Jess graduated in Information Technology in 1996 from the former ML Sultan Technikon, now Durban University
-              of Technology. Since joining Accenture in 2008, she has led large-scale global workforce and business
-              transformation programmes. Her career has given her experience in technology, organisational change,
+              of Technology. From then until she joined Accenture in 2008, she built her programming career, moving to the
+              USA at the age of 25 to grow it internationally.
+            </p>
+            <p className="lead mt-5 text-slate">
+              At Accenture she has led large-scale global workforce and business transformation programmes, and she is
+              currently a Managing Director. Her career has given her experience in technology, organisational change,
               international collaboration and leadership across cultures.
             </p>
-            <dl className="mt-10 grid grid-cols-2 gap-6">
+            <dl className="mt-10 grid grid-cols-2 gap-x-6 gap-y-8">
               {[
                 ["1996", "Graduated in Information Technology"],
+                ["Age 25", "Moved to the USA to grow her programming career"],
                 ["2008", "Joined Accenture"],
+                ["Today", "Managing Director"],
               ].map(([year, what]) => (
                 <div key={year} className="flex flex-col border-t-4 border-coral pt-4">
                   <dt className="order-2 text-slate">{what}</dt>
-                  <dd className="display text-[clamp(2.8rem,6vw,5rem)]">{year}</dd>
+                  <dd className="display text-[clamp(2.2rem,4.6vw,3.8rem)]">{year}</dd>
                 </div>
               ))}
             </dl>
@@ -110,7 +116,8 @@ export default function About() {
             </h2>
             <p className="lead mt-7 text-paper/80">
               Beyond her corporate career, Jess founded EnjoyVino, a passion project dedicated to bringing South African
-              wines to Spain and sharing the stories behind them. The project reflects her interest in connecting
+              wines to Spain and sharing the stories behind them with the European communities of Marbella, among them
+              many Dutch, Swedish, Russian and British residents. The project reflects her interest in connecting
               cultures, people and experiences.
             </p>
             <svg viewBox="0 0 300 70" className="mt-10 w-full stroke-coral" fill="none" aria-hidden>
@@ -120,10 +127,50 @@ export default function About() {
             </svg>
             <p className="flex justify-between text-sm font-bold">
               <span>South Africa</span>
-              <span>Spain</span>
+              <span>Marbella</span>
             </p>
           </Reveal>
         </div>
+      </section>
+
+      <section className="section bg-ink text-paper">
+        <div className="shell grid items-center gap-14 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1fr)] lg:gap-24">
+          <Wipe className="relative aspect-[3/4] w-full max-w-md justify-self-center lg:justify-self-start">
+            <Image
+              src="/images/about-home.jpg"
+              alt="Jess Banuelos Nair smiling, seated in a pink armchair"
+              fill
+              sizes="(min-width: 1024px) 28rem, 90vw"
+              className="object-cover object-[50%_35%]"
+            />
+          </Wipe>
+          <Reveal>
+            <h2 className="display h-lg">
+              The person <span className="text-coral">behind the career</span>
+            </h2>
+            <p className="lead mt-7 text-paper/80">
+              Jess is a mother to a daughter. She, her husband and their daughter currently live in Marbella, Spain.
+              Her story is as much about the roles she holds at home as the ones she holds at work, and motherhood and
+              family sit at the heart of her memoir.
+            </p>
+            <p className="lead mt-5 text-paper/80">
+              She was often the only Indian South African woman in the room at executive meetings, a perspective that
+              shapes how she leads.
+            </p>
+          </Reveal>
+        </div>
+      </section>
+
+      <section className="section">
+        <Reveal className="shell max-w-5xl">
+          <h2 className="display h-lg">
+            Lead with Humanity. <span className="text-coral-deep">Listen to Understand.</span> Deliver with Impact.
+          </h2>
+          <p className="lead mt-7 max-w-3xl text-slate">
+            Jess&apos;s motto says that she listens before she leads, values people as individuals and believes that
+            compassion drives results.
+          </p>
+        </Reveal>
       </section>
 
       <section className="bg-charcoal text-paper">
@@ -142,11 +189,11 @@ export default function About() {
           </div>
           <Wipe className="order-1 min-h-[30rem] sm:min-h-[44rem] lg:order-2">
             <Image
-              src="/images/portrait-black.jpg"
-              alt="Portrait of Jess Banuelos Nair looking into the distance"
+              src="/images/about-rooted.jpg"
+              alt="Jess Banuelos Nair seated against a white column, looking into the distance"
               fill
               sizes="(min-width: 1024px) 50vw, 100vw"
-              className="object-cover object-[50%_18%]"
+              className="object-cover object-[60%_30%]"
             />
           </Wipe>
         </div>

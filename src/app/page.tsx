@@ -10,7 +10,7 @@ import { endorsements, site } from "@/lib/site";
 export const metadata = pageMeta({
   title: `${site.name} | Author of ${site.book}`,
   description:
-    "Discover Thriving Across Borders, the leadership memoir by Jess Banuelos Nair: a life shaped by movement, reinvention and resilience, from Durban to the world.",
+    "Discover Thriving Across Borders, the leadership memoir by Jess Banuelos Nair: a life shaped by movement, reinvention and resilience, from South Africa to the world.",
   path: "/",
 });
 
@@ -25,7 +25,7 @@ const themes = ["Resilience & Reinvention", "Leadership Across Cultures", "Mothe
 const ideas = [
   {
     title: "Strength & resilience",
-    text: "Recognising the strengths that help us move through uncertainty, change and personal challenges.",
+    text: "Recognising the strengths that help us move through uncertainty, change and personal barriers, and why naming them is an investment that pays back.",
   },
   {
     title: "Leadership across cultures",
@@ -33,7 +33,7 @@ const ideas = [
   },
   {
     title: "Making room for life",
-    text: "Reflecting on motherhood, relationships, ambition and the choices that shape a meaningful life.",
+    text: "Reflecting on motherhood, relationships, ambition and the architecture of life: we are not designed to be only one role.",
   },
   {
     title: "Human leadership in an AI world",
@@ -41,7 +41,7 @@ const ideas = [
   },
 ];
 
-const route = ["Durban", "United States", "Great Britain", "New Zealand", "Spain", "The Nordics"];
+const route = ["South Africa", "United States", "Great Britain", "New Zealand", "Spain", "The Nordics"];
 
 export default function Home() {
   return (
@@ -62,8 +62,8 @@ export default function Home() {
             </h1>
             <p className="lead rise mt-8 max-w-xl text-paper/80" style={{ animationDelay: "0.6s" }}>
               A life shaped by movement, reinvention and resilience. Discover the journey of Jess Banuelos Nair, an
-              international business leader and entrepreneur whose experiences across countries and cultures reveal what
-              it means to build a meaningful life without losing sight of who you are.
+              international business leader and entrepreneur whose experiences across countries, cultures and personal boundaries reveal
+              what it means to build a meaningful life without losing sight of who you are.
             </p>
             <div className="rise mt-9 flex flex-wrap gap-3" style={{ animationDelay: "0.75s" }}>
               <Link href="/book" className="btn">
@@ -126,13 +126,14 @@ export default function Home() {
           <div>
             <Reveal>
               <h2 className="display h-lg">
-                A journey beyond <span className="text-coral-deep">geographical borders</span>
+                A journey beyond <span className="text-coral-deep">geographical and personal borders</span>
               </h2>
               <p className="lead mt-7 text-slate">
                 <em>Thriving Across Borders</em> is a deeply personal leadership memoir tracing Jess&apos;s journey from
-                apartheid-era Durban to an international life and career. Through stories of professional change, personal
-                loss, motherhood, cultural transitions and new beginnings, the book explores the strengths that help us
-                adapt, grow and remain true to ourselves.
+                apartheid-era Durban, South Africa, to an international life and career. Through stories of professional
+                change, personal loss, motherhood, cultural transitions and new beginnings, the book explores the
+                strengths that help us adapt, grow and remain true to ourselves, how those strengths were cultivated and
+                why identifying them is an investment that pays back.
               </p>
             </Reveal>
             <ul className="mt-10">
@@ -176,6 +177,9 @@ export default function Home() {
                 resilience, curiosity, human connection and the belief that growth begins when we step beyond what feels
                 familiar.
               </p>
+              <p className="mt-6 border-l-4 border-coral pl-5 text-xl font-bold">
+                Lead with Humanity. Listen to Understand. Deliver with Impact.
+              </p>
               <Link href="/about" className="btn mt-10">
                 More about Jess
               </Link>
@@ -189,12 +193,13 @@ export default function Home() {
         <div className="shell">
           <Reveal className="grid gap-8 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:items-end">
             <h2 className="display h-xl">
-              One life. Many countries. <span className="text-coral">Countless lessons.</span>
+              One life. Many borders. <span className="text-coral">Countless lessons.</span>
             </h2>
             <p className="text-grey">
               From South Africa to the United States, Great Britain, New Zealand, Spain and the Nordic countries, each
-              place brought new perspectives, challenges and opportunities. These experiences shaped Jess&apos;s
-              understanding of identity, belonging, leadership and the many ways a person can cross borders.
+              place brought new perspectives, challenges and opportunities. So did the personal borders, barriers and
+              boundaries she crossed along the way. Together they shaped Jess&apos;s understanding of identity,
+              belonging, leadership and the many ways a person can grow.
             </p>
           </Reveal>
           <div className="mt-16">
@@ -241,7 +246,7 @@ export default function Home() {
           <h2 className="display h-xl max-w-5xl">Your next chapter begins beyond your borders.</h2>
           <div className="mt-10 grid gap-8 lg:grid-cols-[minmax(0,34rem)_auto] lg:items-end lg:justify-between">
             <p className="lead">
-              Whether you are building a career across cultures, navigating a new chapter in life or rethinking what
+              Whether you are building a career at home or abroad, navigating a new chapter in life or rethinking what
               success means to you, <em>Thriving Across Borders</em> invites you to recognise your strengths and consider
               the possibilities beyond familiar boundaries.
             </p>
