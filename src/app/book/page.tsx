@@ -16,11 +16,11 @@ export const metadata = pageMeta({
 });
 
 const readers = [
-  "Professionals building their careers, at home and abroad",
-  "Women navigating leadership and personal ambition",
-  "Expatriates creating a life away from home",
+  "Leaders navigating change, growth and transition",
+  "Professionals building their careers at home or abroad",
+  "Women seeking to integrate ambition, leadership and personal fulfilment",
   "Parents balancing competing priorities",
-  "Entrepreneurs embracing change",
+  "Expatriates creating a life away from home",
   "Readers of reflective memoirs about identity, resilience and growth",
 ];
 

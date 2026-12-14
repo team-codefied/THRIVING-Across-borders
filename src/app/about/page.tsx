@@ -6,9 +6,9 @@ import { breadcrumbs, pageMeta, personId } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "About Jess: an international journey",
+  title: "About Jess: leading across cultures",
   description:
-    "Jess Banuelos Nair is an international business leader, technology executive, entrepreneur and author, born in Durban, South Africa, and shaped by life across countries, cultures and personal boundaries.",
+    "Jess Banuelos Nair is a global transformation executive, author and people-centred leader, born in South Africa, of Indian heritage, and now living in Spain.",
   path: "/about",
 });
 
@@ -31,7 +31,7 @@ const journey = [
   {
     kicker: "The wider European journey",
     title: "New roots, wider responsibility",
-    text: "Building a home in Europe while continuing to work across international teams deepened her understanding of belonging, leadership and identity.",
+    text: "Building a home in Spain while continuing to work across international teams deepened her understanding of belonging, leadership and identity.",
   },
 ];
 
@@ -46,15 +46,17 @@ export default function About() {
           <div className="relative z-10 flex flex-col justify-center py-14">
             <h1 className="display text-[clamp(2.3rem,5.4vw,4.9rem)]">
               <span className="mask">
-                <span>An international journey.</span>
+                <span>Thriving across borders.</span>
               </span>
               <span className="mask text-coral">
-                <span style={{ animationDelay: "0.15s" }}>A distinctive perspective.</span>
+                <span style={{ animationDelay: "0.15s" }}>Leading across cultures.</span>
               </span>
             </h1>
             <p className="lead rise mt-8 max-w-xl text-paper/80" style={{ animationDelay: "0.5s" }}>
-              Jess Banuelos Nair is an international business leader, technology executive, entrepreneur and author whose
-              life and career have been shaped by movement across countries, cultures and professional environments.
+              Jessica Banuelos Nair is a global transformation executive, author and people-centred leader whose life and
+              career span four continents. Born in South Africa, of Indian heritage, and now living in Spain, she has built
+              a career helping organisations and individuals navigate change, growth and transformation while staying
+              grounded in their values.
             </p>
           </div>
           <div className="relative h-[34rem] sm:h-[40rem] lg:h-auto">
@@ -87,14 +89,16 @@ export default function About() {
           <Reveal>
             <h2 className="display h-lg">Professional experience</h2>
             <p className="lead mt-7 text-slate">
-              Jess graduated in Information Technology in 1996 from the former ML Sultan Technikon, now Durban University
-              of Technology. From then until she joined Accenture in 2008, she built her programming career, moving to the
-              USA at the age of 25 to grow it internationally.
+              As a Managing Director at Accenture, Jessica leads large-scale transformation programmes for global
+              organisations, helping leaders navigate growth, change and the future of work.
             </p>
             <p className="lead mt-5 text-slate">
-              At Accenture she has led large-scale global workforce and business transformation programmes, and she is
-              currently a Managing Director. Her career has given her experience in technology, organisational change,
-              international collaboration and leadership across cultures.
+              Over more than two decades, she has built a career at the intersection of technology, business
+              transformation and human potential, working across industries, cultures and geographies.
+            </p>
+            <p className="lead mt-5 text-slate">
+              Her leadership approach combines strategic thinking, cultural intelligence and a deep belief that
+              organisations thrive when people do.
             </p>
             <dl className="mt-10 grid grid-cols-2 gap-x-6 gap-y-8">
               {[
@@ -115,10 +119,12 @@ export default function About() {
               Entrepreneurship <span className="block text-coral">EnjoyVino</span>
             </h2>
             <p className="lead mt-7 text-paper/80">
-              Beyond her corporate career, Jess founded EnjoyVino, a passion project dedicated to bringing South African
-              wines to Spain and sharing the stories behind them with the European communities of Marbella, among them
-              many Dutch, Swedish, Russian and British residents. The project reflects her interest in connecting
-              cultures, people and experiences.
+              Outside her corporate career, Jessica founded EnjoyVino, a passion project that brings together people,
+              cultures and stories through South African wine experiences in Europe.
+            </p>
+            <p className="lead mt-5 text-paper/80">
+              The initiative reflects a belief that meaningful connections often begin around shared experiences and
+              conversations.
             </p>
             <svg viewBox="0 0 300 70" className="mt-10 w-full stroke-coral" fill="none" aria-hidden>
               <path d="M10 56Q150-34 290 56" strokeWidth="1.5" strokeDasharray="5 6" />
@@ -127,7 +133,7 @@ export default function About() {
             </svg>
             <p className="flex justify-between text-sm font-bold">
               <span>South Africa</span>
-              <span>Marbella</span>
+              <span>Europe</span>
             </p>
           </Reveal>
         </div>
@@ -148,15 +154,23 @@ export default function About() {
             <h2 className="display h-lg">
               The person <span className="text-coral">behind the career</span>
             </h2>
-            <p className="lead mt-7 text-paper/80">
-              Jess is a mother to a daughter. She, her husband and their daughter currently live in Marbella, Spain.
-              Her story is as much about the roles she holds at home as the ones she holds at work, and motherhood and
-              family sit at the heart of her memoir.
-            </p>
-            <p className="lead mt-5 text-paper/80">
-              She was often the only Indian South African woman in the room at executive meetings, a perspective that
-              shapes how she leads.
-            </p>
+            <div className="lead mt-7 space-y-5 text-paper/80">
+              <p>Jess believes that success should never be defined by a single role.</p>
+              <p>
+                Currently living in Marbella, Spain, with her husband and daughter, she has experienced firsthand the
+                opportunities and challenges of building a life across cultures, countries and life stages.
+              </p>
+              <p>
+                As a wife, mother, executive and author, she understands the challenges and rewards of balancing ambition,
+                family, personal growth and leadership.
+              </p>
+              <p>These experiences inspired one of the central ideas explored throughout her writing:</p>
+              <p className="display h-md text-coral">The Architecture of Life.</p>
+              <p>
+                The belief that a meaningful life is built by designing the relationships, experiences and priorities that
+                matter most.
+              </p>
+            </div>
           </Reveal>
         </div>
       </section>
@@ -164,12 +178,8 @@ export default function About() {
       <section className="section">
         <Reveal className="shell max-w-5xl">
           <h2 className="display h-lg">
-            Lead with Humanity. <span className="text-coral-deep">Listen to Understand.</span> Deliver with Impact.
+            Anchor in Values. <span className="text-coral-deep">Adapt with Courage.</span> Thrive Across Borders.
           </h2>
-          <p className="lead mt-7 max-w-3xl text-slate">
-            Jess&apos;s motto says that she listens before she leads, values people as individuals and believes that
-            compassion drives results.
-          </p>
         </Reveal>
       </section>
 

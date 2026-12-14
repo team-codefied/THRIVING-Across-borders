@@ -4,15 +4,15 @@ export const shortBio =
   "Jess Banuelos Nair is an international business leader, technology executive, entrepreneur and author. Since joining Accenture in 2008, she has led large-scale global workforce and business transformation programmes. Originally from Durban, South Africa, her life and career across countries have shaped her perspective on cross-cultural leadership, resilience and personal growth. She is the author of Thriving Across Borders and founder of EnjoyVino, a project connecting South African wines with audiences in Europe.";
 
 export const bookDescription = [
-  "Thriving Across Borders is an inspiring memoir of resilience, reinvention, ambition and personal growth. From growing up in apartheid-era South Africa to building an international career and a life shaped by different cultures, Jess Banuelos Nair reflects on the experiences that shaped her as a woman, mother, entrepreneur and global business leader.",
+  "Thriving Across Borders is a leadership memoir of resilience, reinvention, ambition and personal growth. From growing up in apartheid-era South Africa to building a life across four continents shaped by different cultures, Jess Banuelos Nair reflects on the experiences that shaped her as a woman, mother, entrepreneur and global business leader.",
   "Through personal stories of professional challenges, cultural transitions, motherhood, family, loss and new beginnings, Jess explores what it means to thrive in an ever-changing world. The book considers success not simply as a measure of career achievements or geographical milestones, but as the ability to remain authentic, embrace change and make room for the things that matter most. It is as much about crossing personal borders, barriers and boundaries as it is about crossing countries.",
 ];
 
 export const parts = [
   {
     no: "One",
-    title: "Growing up in South Africa",
-    text: "The foundations of Jess's story: childhood in apartheid-era South Africa, early influences and the beginning of her professional life.",
+    title: "Foundations",
+    text: "Growing up in apartheid-era South Africa and the values that shaped a lifetime of resilience.",
   },
   {
     no: "Two",
@@ -21,7 +21,7 @@ export const parts = [
   },
   {
     no: "Three",
-    title: "Motherhood and meaning",
+    title: "The Architecture of Life",
     text: "Exploring the expansion of identity through motherhood, family, home and changing priorities.",
   },
   {
@@ -33,12 +33,12 @@ export const parts = [
 
 export const discoveries = [
   "How recognising personal strengths can help navigate uncertainty and change.",
-  "Why cultural awareness and adaptability matter in an international environment.",
-  "How professional ambition can coexist with family, relationships and personal purpose.",
+  "Why cultural intelligence has become one of the most valuable leadership skills of our time.",
+  "How ambition and fulfilment can coexist rather than compete.",
   "Why human judgement, empathy and experience remain important in an AI-enabled world.",
-  "How geographical and personal boundaries can become opportunities for growth.",
-  "How those strengths were cultivated, and why identifying your own is an investment that pays back.",
-  "The architecture of life: how we can perform many roles well, because we are not designed to be only one.",
+  "How borders, whether geographical or personal, can become catalysts for growth.",
+  "Why understanding your strengths is one of the greatest investments you can make.",
+  "The Architecture of Life: creating space for career, family, purpose and personal growth without defining yourself through only one role.",
 ];
 
 export const topics = [
@@ -59,7 +59,7 @@ export const pressRelease = {
   body: [
     "What does it take to build a successful life across countries, cultures and continents without losing sight of who you are? That question sits at the heart of Thriving Across Borders, a deeply personal leadership memoir by Jess Banuelos Nair, published by Authors Crew.",
     ...bookDescription,
-    "The story unfolds in four parts: Growing Up in South Africa; Finding My Voice Across Borders; Motherhood and Meaning; and New Roots, Wider Responsibility.",
-    "Thriving Across Borders is for professionals building their careers at home and abroad, women navigating leadership and personal ambition, expatriates creating a life away from home, parents balancing competing priorities, entrepreneurs embracing change and readers who enjoy reflective memoirs about identity, resilience and growth.",
+    "The story unfolds in four parts: Foundations; Finding My Voice Across Borders; The Architecture of Life; and New Roots, Wider Responsibility.",
+    "Thriving Across Borders is for leaders navigating change, growth and transition, professionals building their careers at home or abroad, women seeking to integrate ambition, leadership and personal fulfilment, parents balancing competing priorities, expatriates creating a life away from home and readers who enjoy reflective memoirs about identity, resilience and growth.",
   ],
 };

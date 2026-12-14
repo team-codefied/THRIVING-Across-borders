@@ -32,8 +32,8 @@ const ideas = [
     text: "Learning to listen, adapt and lead with awareness in different cultural and professional environments.",
   },
   {
-    title: "Making room for life",
-    text: "Reflecting on motherhood, relationships, ambition and the architecture of life: we are not designed to be only one role.",
+    title: "The Architecture of Life",
+    text: "A reflection on how career, family, relationships and purpose form part of a larger whole. We are not defined by a single role, but by how we bring those roles together.",
   },
   {
     title: "Human leadership in an AI world",
@@ -61,9 +61,10 @@ export default function Home() {
               ))}
             </h1>
             <p className="lead rise mt-8 max-w-xl text-paper/80" style={{ animationDelay: "0.6s" }}>
-              A life shaped by movement, reinvention and resilience. Discover the journey of Jess Banuelos Nair, an
-              international business leader and entrepreneur whose experiences across countries, cultures and personal boundaries reveal
-              what it means to build a meaningful life without losing sight of who you are.
+              Thriving Across Borders is a story of global leadership, personal reinvention and the strengths that help us
+              navigate change. Through experiences spanning continents, cultures, motherhood, loss and career
+              transformation, Jess Banuelos Nair explores what it means to lead with humanity, stay grounded in your values
+              and build a meaningful life in a rapidly changing world.
             </p>
             <div className="rise mt-9 flex flex-wrap gap-3" style={{ animationDelay: "0.75s" }}>
               <Link href="/book" className="btn">
@@ -77,10 +78,10 @@ export default function Home() {
 
           <div className="relative h-[34rem] sm:h-[40rem] lg:h-auto">
             <Figure
-              src="/images/cutout-black.webp"
+              src="/images/hero-black.webp"
               alt="Jess Banuelos Nair, seated, wearing black"
-              width={958}
-              height={1929}
+              width={1071}
+              height={1866}
               eager
               className="!absolute inset-x-0 bottom-0 top-8"
             />
@@ -128,13 +129,20 @@ export default function Home() {
               <h2 className="display h-lg">
                 A journey beyond <span className="text-coral-deep">geographical and personal borders</span>
               </h2>
-              <p className="lead mt-7 text-slate">
-                <em>Thriving Across Borders</em> is a deeply personal leadership memoir tracing Jess&apos;s journey from
-                apartheid-era Durban, South Africa, to an international life and career. Through stories of professional
-                change, personal loss, motherhood, cultural transitions and new beginnings, the book explores the
-                strengths that help us adapt, grow and remain true to ourselves, how those strengths were cultivated and
-                why identifying them is an investment that pays back.
-              </p>
+              <div className="lead mt-7 space-y-4 text-slate">
+                <p>
+                  Born in apartheid-era South Africa, of Indian heritage, and now living in Spain, Jessica Banuelos Nair has
+                  built a life and career across four continents.
+                </p>
+                <p>
+                  As a Managing Director at Accenture, global transformation leader, entrepreneur and author, she has spent
+                  more than two decades helping organisations and individuals navigate change, growth and transformation.
+                </p>
+                <p>Through her personal story and professional experiences, she explores a question relevant to all of us:</p>
+                <p className="font-bold text-charcoal">
+                  How do we stay rooted in our values while remaining open to who we can become?
+                </p>
+              </div>
             </Reveal>
             <ul className="mt-10">
               {themes.map((t, i) => (
@@ -172,13 +180,13 @@ export default function Home() {
                 Meet Jess <span className="block text-coral">Banuelos Nair</span>
               </h2>
               <p className="lead mt-8 text-paper/80">
-                Technology executive, global leader, entrepreneur and author, Jess has built her life across cultures and
-                continents. Her professional journey and personal experiences have shaped a perspective grounded in
-                resilience, curiosity, human connection and the belief that growth begins when we step beyond what feels
-                familiar.
+                Global transformation executive, People-Centred Leader, Managing Director at Accenture and author of
+                Thriving Across Borders. Having lived and worked across four continents, she brings a distinctive
+                perspective on leadership, resilience, cultural intelligence and human potential.
               </p>
-              <p className="mt-6 border-l-4 border-coral pl-5 text-xl font-bold">
-                Lead with Humanity. Listen to Understand. Deliver with Impact.
+              <p className="lead mt-5 text-paper/80">Her work is driven by a simple belief:</p>
+              <p className="mt-4 border-l-4 border-coral pl-5 text-xl font-bold">
+                People thrive when they remain rooted in their values while staying open to growth, change and possibility.
               </p>
               <Link href="/about" className="btn mt-10">
                 More about Jess
