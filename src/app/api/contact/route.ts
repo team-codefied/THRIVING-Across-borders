@@ -1,6 +1,7 @@
 import { Resend } from "resend";
 import { enquiryTypes, isEmail } from "@/lib/enquiry";
 import { fail, foreign, limited, readBody, text } from "@/lib/mail";
+import { contactEmail } from "@/lib/site";
 
 export async function POST(request: Request) {
   if (foreign(request)) return fail("Request not allowed.", 403);
@@ -22,15 +23,16 @@ export async function POST(request: Request) {
   if (!body.consent) return fail("Please confirm the privacy consent box.");
   if (limited(request, "contact")) return fail("Too many messages. Please try again in a few minutes.", 429);
 
-  const { RESEND_API_KEY, CONTACT_TO_EMAIL, CONTACT_FROM_EMAIL } = process.env;
-  if (!RESEND_API_KEY || !CONTACT_TO_EMAIL || !CONTACT_FROM_EMAIL) {
+  const { RESEND_API_KEY, CONTACT_FROM_EMAIL } = process.env;
+  const to = process.env.CONTACT_TO_EMAIL || contactEmail;
+  if (!RESEND_API_KEY || !CONTACT_FROM_EMAIL) {
     console.error("Contact form: Resend environment variables are not set.");
     return fail("The contact form is not set up yet, so your message was not sent.", 503);
   }
 
   const { error } = await new Resend(RESEND_API_KEY).emails.send({
     from: CONTACT_FROM_EMAIL,
-    to: CONTACT_TO_EMAIL,
+    to,
     replyTo: email,
     subject: `[${type}] ${subject || `Website enquiry from ${name}`}`,
     text: [

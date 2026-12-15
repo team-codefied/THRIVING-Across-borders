@@ -1,7 +1,7 @@
 import { Resend } from "resend";
 import { isEmail } from "@/lib/enquiry";
 import { fail, foreign, limited, readBody, text } from "@/lib/mail";
-import { site } from "@/lib/site";
+import { contactEmail, site } from "@/lib/site";
 
 export async function POST(request: Request) {
   if (foreign(request)) return fail("Request not allowed.", 403);
@@ -46,9 +46,18 @@ export async function POST(request: Request) {
       "",
       "To leave the list, reply to this email with the word unsubscribe.",
     ].join("\n"),
-    replyTo: process.env.CONTACT_TO_EMAIL,
+    replyTo: process.env.CONTACT_TO_EMAIL || contactEmail,
   });
   if (welcome.error) console.error("Welcome email:", welcome.error);
+
+  // Tell the site owner about the new subscriber.
+  const notice = await resend.emails.send({
+    from: CONTACT_FROM_EMAIL,
+    to: process.env.CONTACT_TO_EMAIL || contactEmail,
+    subject: "New newsletter sign-up",
+    text: `${email} joined the ${site.book} mailing list.`,
+  });
+  if (notice.error) console.error("Sign-up notice:", notice.error);
 
   return Response.json({ ok: true });
 }

@@ -3,7 +3,7 @@ import ContactForm from "@/components/ContactForm";
 import SocialLinks from "@/components/SocialLinks";
 import { enquiryTypes } from "@/lib/enquiry";
 import { breadcrumbs, pageMeta } from "@/lib/seo";
-import { socials } from "@/lib/site";
+import { contactEmail, socials } from "@/lib/site";
 
 export const metadata = pageMeta({
   title: "Contact",
@@ -47,6 +47,13 @@ export default function Contact() {
                 </li>
               ))}
             </ul>
+            <p className="mt-10">
+              Prefer email? Write to{" "}
+              <a className="link font-bold" href={`mailto:${contactEmail}`}>
+                {contactEmail}
+              </a>
+              .
+            </p>
             {socials.some((s) => s.url) && (
               <div className="mt-10">
                 <p>Follow Jess on her official social channels.</p>

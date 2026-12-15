@@ -25,11 +25,14 @@ export const nav = [
 ] as const;
 
 /** Add the official profile URLs when supplied. */
-export const socials: { platform: "facebook" | "instagram" | "twitter"; label: string; url: string }[] = [
-  { platform: "facebook", label: "Facebook", url: "" },
-  { platform: "instagram", label: "Instagram", url: "" },
-  { platform: "twitter", label: "X (Twitter)", url: "" },
+export const socials: { platform: "facebook" | "instagram" | "linkedin"; label: string; url: string }[] = [
+  { platform: "facebook", label: "Facebook", url: "https://www.facebook.com/share/1AMB5tz6M4/" },
+  { platform: "instagram", label: "Instagram", url: "https://www.instagram.com/jessnair/" },
+  { platform: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/in/jessica-banuelos-vela-nair-1581b61" },
 ];
+
+/** Where contact form enquiries and new newsletter sign-ups are delivered. */
+export const contactEmail = "info@thrivingacross.com";
 
 /** Add confirmed retailer links, e.g. { label: "Buy on Amazon", url: "https://..." } */
 export const retailers: { label: string; url: string }[] = [];
