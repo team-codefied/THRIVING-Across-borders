@@ -4,8 +4,9 @@ export const shortBio =
   "Jess Banuelos Nair is an international business leader, technology executive, entrepreneur and author. Since joining Accenture in 2008, she has led large-scale global workforce and business transformation programmes. Originally from Durban, South Africa, her life and career across countries have shaped her perspective on cross-cultural leadership, resilience and personal growth. She is the author of Thriving Across Borders and founder of EnjoyVino, a project connecting South African wines with audiences in Europe.";
 
 export const bookDescription = [
-  "Thriving Across Borders is a leadership memoir of resilience, reinvention, ambition and personal growth. From growing up in apartheid-era South Africa to building a life across four continents shaped by different cultures, Jess Banuelos Nair reflects on the experiences that shaped her as a woman, mother, entrepreneur and global business leader.",
-  "Through personal stories of professional challenges, cultural transitions, motherhood, family, loss and new beginnings, Jess explores what it means to thrive in an ever-changing world. The book considers success not simply as a measure of career achievements or geographical milestones, but as the ability to remain authentic, embrace change and make room for the things that matter most. It is as much about crossing personal borders, barriers and boundaries as it is about crossing countries.",
+  "Thriving Across Borders is a leadership memoir of audacity, reinvention, ambition and personal growth. From growing up in apartheid-era South Africa to building a life across four continents shaped by different cultures, Jess Banuelos Nair reflects on the experiences that shaped her as a woman, mother, entrepreneur and global business leader.",
+  "Through personal and professional stories, she shows that understanding your strengths can change the trajectory of your life. When you recognise what you bring to the table, your unique perspective and capacity to adapt, the borders that once seemed intimidating begin to look like open doors.",
+  "Each chapter highlights a strength cultivated and concludes with a \"Lesson to Carry Forward\", inviting readers to reflect on their own journey of growth, adaptation and possibility.",
 ];
 
 export const parts = [

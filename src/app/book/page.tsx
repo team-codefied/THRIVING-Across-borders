@@ -82,7 +82,7 @@ export default function BookPage() {
           </Reveal>
           <div className="mt-14 grid gap-10 border-t border-charcoal/20 pt-10 md:grid-cols-2">
             {bookDescription.map((p, i) => (
-              <Reveal key={i} delay={i * 0.12}>
+              <Reveal key={i} delay={i * 0.12} className={i === 0 ? "md:col-span-2" : undefined}>
                 <p className="lead text-slate">{p}</p>
               </Reveal>
             ))}

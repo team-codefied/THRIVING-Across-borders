@@ -53,7 +53,7 @@ export default function About() {
               </span>
             </h1>
             <p className="lead rise mt-8 max-w-xl text-paper/80" style={{ animationDelay: "0.5s" }}>
-              Jessica Banuelos Nair is a global transformation executive, author and people-centred leader whose life and
+              Jess Banuelos Nair is a global transformation executive, author and people-centred leader whose life and
               career span four continents. Born in South Africa, of Indian heritage, and now living in Spain, she has built
               a career helping organisations and individuals navigate change, growth and transformation while staying
               grounded in their values.
@@ -89,16 +89,19 @@ export default function About() {
           <Reveal>
             <h2 className="display h-lg">Professional experience</h2>
             <p className="lead mt-7 text-slate">
-              As a Managing Director at Accenture, Jessica leads large-scale transformation programmes for global
-              organisations, helping leaders navigate growth, change and the future of work.
+              As a Managing Director at Accenture, Jess leads large-scale digital transformation programmes for global
+              organisations, helping businesses achieve their strategic objectives and realise value faster.
             </p>
             <p className="lead mt-5 text-slate">
-              Over more than two decades, she has built a career at the intersection of technology, business
-              transformation and human potential, working across industries, cultures and geographies.
+              With nearly three decades of experience leading multicultural teams, she has learned that technical
+              expertise alone does not guarantee successful delivery. Understanding people, connecting across
+              nationalities and providing the right support are equally essential. Cross-cultural fluency is central to
+              her leadership, enabling her to build trust, unite diverse teams and achieve positive outcomes for
+              clients.
             </p>
             <p className="lead mt-5 text-slate">
-              Her leadership approach combines strategic thinking, cultural intelligence and a deep belief that
-              organisations thrive when people do.
+              Passionate about empowering people to grow, thrive and enjoy the journey, she believes that organisations
+              thrive when people do.
             </p>
             <dl className="mt-10 grid grid-cols-2 gap-x-6 gap-y-8">
               {[
@@ -119,7 +122,7 @@ export default function About() {
               Entrepreneurship <span className="block text-coral">EnjoyVino</span>
             </h2>
             <p className="lead mt-7 text-paper/80">
-              Outside her corporate career, Jessica founded EnjoyVino, a passion project that brings together people,
+              Outside her corporate career, Jess founded EnjoyVino, a passion project that brings together people,
               cultures and stories through South African wine experiences in Europe.
             </p>
             <p className="lead mt-5 text-paper/80">

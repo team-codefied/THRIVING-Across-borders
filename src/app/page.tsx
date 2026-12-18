@@ -129,20 +129,14 @@ export default function Home() {
               <h2 className="display h-lg">
                 A journey beyond <span className="text-coral-deep">geographical and personal borders</span>
               </h2>
-              <div className="lead mt-7 space-y-4 text-slate">
-                <p>
-                  Born in apartheid-era South Africa, of Indian heritage, and now living in Spain, Jessica Banuelos Nair has
-                  built a life and career across four continents.
-                </p>
-                <p>
-                  As a Managing Director at Accenture, global transformation leader, entrepreneur and author, she has spent
-                  more than two decades helping organisations and individuals navigate change, growth and transformation.
-                </p>
-                <p>Through her personal story and professional experiences, she explores a question relevant to all of us:</p>
-                <p className="font-bold text-charcoal">
-                  How do we stay rooted in our values while remaining open to who we can become?
-                </p>
-              </div>
+              <p className="lead mt-7 text-slate">
+                Born in apartheid-era South Africa and now living in Spain, Jess Banuelos Nair has spent nearly three
+                decades navigating cultural transitions, personal reinvention and extraordinary periods of global
+                change, from 9/11 and the global financial crisis to COVID-19 and the rise of AI. Through her
+                experiences, she explores how understanding our strengths, adapting with courage and crossing both
+                visible and invisible borders can help us create a life that is not only successful, but deeply
+                fulfilling.
+              </p>
             </Reveal>
             <ul className="mt-10">
               {themes.map((t, i) => (
