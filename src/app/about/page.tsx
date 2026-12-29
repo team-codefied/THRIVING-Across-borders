@@ -89,7 +89,7 @@ export default function About() {
           <Reveal>
             <h2 className="display h-lg">Professional experience</h2>
             <p className="lead mt-7 text-slate">
-              As a Managing Director at Accenture, Jess leads large-scale digital transformation programmes for global
+              As a Managing Director at <strong className="font-bold text-charcoal">Accenture</strong>, Jess leads large-scale digital transformation programmes for global
               organisations, helping businesses achieve their strategic objectives and realise value faster.
             </p>
             <p className="lead mt-5 text-slate">
