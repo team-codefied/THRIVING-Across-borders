@@ -13,7 +13,7 @@ export const site = {
     process.env.NEXT_PUBLIC_SITE_URL ?? (vercel ? `https://${vercel}` : "http://localhost:3000")
   ).replace(/\/$/, ""),
   description:
-    "The official website of Jess Banuelos Nair, international business leader and author of Thriving Across Borders, a leadership memoir about resilience, reinvention and building a life across cultures.",
+    "The official website of Jess Banuelos Nair, global business leader and author of Thriving Across Borders, a leadership memoir about resilience, reinvention and building a life across cultures.",
 };
 
 export const nav = [

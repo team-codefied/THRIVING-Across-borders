@@ -63,7 +63,7 @@ export default function Header() {
 
         <div className="flex items-center gap-1 sm:gap-2">
           <SocialLinks className="hidden min-[1180px]:flex" />
-          <Link href="/book#buy" className="btn !min-h-11 whitespace-nowrap max-sm:!px-3 max-sm:!text-[0.68rem] sm:!px-5">
+          <Link href="/book#buy" className="btn !min-h-11 whitespace-nowrap max-[359px]:!hidden max-sm:!px-3 max-sm:!text-[0.68rem] sm:!px-5">
             Get the book
           </Link>
           <button

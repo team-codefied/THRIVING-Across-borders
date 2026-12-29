@@ -85,7 +85,7 @@ export default function About() {
       </section>
 
       <section className="section">
-        <div className="shell grid gap-14 lg:grid-cols-2 lg:gap-24">
+        <div className="shell grid grid-cols-[minmax(0,1fr)] gap-14 lg:grid-cols-[repeat(2,minmax(0,1fr))] lg:gap-24">
           <Reveal>
             <h2 className="display h-lg">Professional experience</h2>
             <p className="lead mt-7 text-slate">
@@ -116,9 +116,10 @@ export default function About() {
                 </div>
               ))}
             </dl>
+            <p className="mt-10 italic text-slate">All that is written here is in compliance with Accenture.</p>
           </Reveal>
           <Reveal delay={0.15} className="self-end bg-charcoal p-8 text-paper sm:p-12">
-            <h2 className="display h-lg">
+            <h2 className="display text-[clamp(1.3rem,6.6vw,2rem)] lg:text-[clamp(1.6rem,2.7vw,2.7rem)]">
               Entrepreneurship <span className="block text-coral">EnjoyVino</span>
             </h2>
             <p className="lead mt-7 text-paper/80">

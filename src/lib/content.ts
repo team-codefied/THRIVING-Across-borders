@@ -1,7 +1,7 @@
 /* Copy from the client content brief that is used on more than one page. */
 
 export const shortBio =
-  "Jess Banuelos Nair is an international business leader, technology executive, entrepreneur and author. Since joining Accenture in 2008, she has led large-scale global workforce and business transformation programmes. Originally from Durban, South Africa, her life and career across countries have shaped her perspective on cross-cultural leadership, resilience and personal growth. She is the author of Thriving Across Borders and founder of EnjoyVino, a project connecting South African wines with audiences in Europe.";
+  "Jess Banuelos Nair is a global business leader, technology executive, entrepreneur and author. Since joining Accenture in 2008, she has led large-scale global workforce and business transformation programmes. Originally from Durban, South Africa, her life and career across countries have shaped her perspective on cross-cultural leadership, resilience and personal growth. She is the author of Thriving Across Borders and founder of EnjoyVino, a project connecting South African wines with audiences in Europe.";
 
 export const bookDescription = [
   "Thriving Across Borders is a leadership memoir of audacity, reinvention, ambition and personal growth. From growing up in apartheid-era South Africa to building a life across four continents shaped by different cultures, Jess Banuelos Nair reflects on the experiences that shaped her as a woman, mother, entrepreneur and global business leader.",
