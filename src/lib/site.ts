@@ -44,7 +44,26 @@ export const retailers: { label: string; url: string }[] = [{ label: "Buy on Ama
  * Kgomotso Lebele, Prativa Dhal, Alfons van den Heuvel. Set `pull: true` on Prativa Dhal's
  * to repeat it above the closing "Get the book" button. The section stays hidden while empty.
  */
-export const endorsements: { quote: string; name: string; role: string; pull?: boolean }[] = [];
+export const endorsements: { quote: string; name: string; role: string; pull?: boolean }[] = [
+  {
+    quote:
+      "Jess’s story is a powerful example of how a global life can broaden your perspective without diminishing your identity.",
+    name: "Kgomotso Lebele",
+    role: "Country Managing Director and Chairman, Accenture South Africa",
+  },
+  {
+    quote:
+      "An extremely inspiring and relatable read for women, global professionals and an invitation to anyone navigating change.",
+    name: "Prativa Dhal",
+    role: "Senior Strategic Leader, Volvo Group, India",
+    pull: true,
+  },
+  {
+    quote: "An extraordinary international journey… an inspiring and highly engaging read.",
+    name: "Alfons van den Heuvel",
+    role: "Head of ERP Migration for ABS & Finance, ASML, Netherlands",
+  },
+];
 
 /** Confirmed press coverage only. */
 export const coverage: { title: string; outlet: string; url: string }[] = [];
