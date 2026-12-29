@@ -116,7 +116,7 @@ export default function About() {
                 </div>
               ))}
             </dl>
-            <p className="mt-10 italic text-slate">All that is written here is in compliance with Accenture.</p>
+            <p className="mt-10 text-sm italic text-slate">All that is written here is in compliance with Accenture.</p>
           </Reveal>
           <Reveal delay={0.15} className="self-end bg-charcoal p-8 text-paper sm:p-12">
             <h2 className="display text-[clamp(1.3rem,6.6vw,2rem)] lg:text-[clamp(1.6rem,2.7vw,2.7rem)]">

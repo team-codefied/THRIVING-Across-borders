@@ -6,6 +6,8 @@
   --color-ink: #17171d;
   --color-coral: #ed7c7c;
   --color-coral-deep: #b04545;
+  --color-blush: #f6e6e3;
+  --font-serif: Georgia, "Times New Roman", serif;
   --color-paper: #f5f1f0;
   --color-grey: #a7a3a5;
   --color-slate: #55525a;
@@ -148,6 +150,16 @@
     color: var(--color-paper);
   }
   .btn-dark:hover {
+    color: var(--color-ink);
+    border-color: var(--color-paper);
+  }
+  /* A coral button would vanish on a coral band. */
+  .bg-coral .btn:not(.btn-dark) {
+    background: var(--color-ink);
+    border-color: var(--color-ink);
+    color: var(--color-paper);
+  }
+  .bg-coral .btn:not(.btn-dark):hover {
     color: var(--color-ink);
     border-color: var(--color-paper);
   }

@@ -63,9 +63,9 @@ export default function Header() {
 
         <div className="flex items-center gap-1 sm:gap-2">
           <SocialLinks className="hidden min-[1180px]:flex" />
-          <Link href="/book#buy" className="btn !min-h-11 whitespace-nowrap max-[359px]:!hidden max-sm:!px-3 max-sm:!text-[0.68rem] sm:!px-5">
+          <a href="/buy" className="btn !min-h-11 whitespace-nowrap max-[359px]:!hidden max-sm:!px-3 max-sm:!text-[0.68rem] sm:!px-5">
             Get the book
-          </Link>
+          </a>
           <button
             type="button"
             className="grid size-11 cursor-pointer place-items-center min-[1180px]:hidden"
@@ -113,9 +113,9 @@ export default function Header() {
               </ul>
             </nav>
             <div className="shell mt-8 mb-10 flex flex-col items-start gap-5">
-              <Link href="/book#buy" onClick={() => setOpen(false)} className="btn w-full">
+              <a href="/buy" onClick={() => setOpen(false)} className="btn w-full">
                 Get the book
-              </Link>
+              </a>
               <SocialLinks />
             </div>
           </motion.div>

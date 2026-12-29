@@ -34,11 +34,17 @@ export const socials: { platform: "facebook" | "instagram" | "linkedin"; label: 
 /** Where contact form enquiries and new newsletter sign-ups are delivered. */
 export const contactEmail = "info@thrivingacross.com";
 
-/** Add confirmed retailer links, e.g. { label: "Buy on Amazon", url: "https://..." } */
-export const retailers: { label: string; url: string }[] = [];
+export const amazonUrl = "https://www.amazon.com/Thriving-Across-Borders-Jessica-Banuelos/dp/1969282649?th=1";
 
-/** Approved endorsements only, in the endorser's exact wording. */
-export const endorsements: { quote: string; name: string; role: string }[] = [];
+/** Confirmed retailer links. */
+export const retailers: { label: string; url: string }[] = [{ label: "Buy on Amazon", url: amazonUrl }];
+
+/**
+ * Approved endorsements only, in the endorser's exact wording. Order requested by the client:
+ * Kgomotso Lebele, Prativa Dhal, Alfons van den Heuvel. Set `pull: true` on Prativa Dhal's
+ * to repeat it above the closing "Get the book" button. The section stays hidden while empty.
+ */
+export const endorsements: { quote: string; name: string; role: string; pull?: boolean }[] = [];
 
 /** Confirmed press coverage only. */
 export const coverage: { title: string; outlet: string; url: string }[] = [];

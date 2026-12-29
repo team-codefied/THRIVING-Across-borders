@@ -44,6 +44,7 @@ const ideas = [
 const route = ["South Africa", "United States", "Great Britain", "New Zealand", "Spain", "The Nordics"];
 
 export default function Home() {
+  const pull = endorsements.find((e) => e.pull);
   return (
     <>
       {/* Hero */}
@@ -132,7 +133,7 @@ export default function Home() {
               <p className="lead mt-7 text-slate">
                 Born in apartheid-era South Africa and now living in Spain, Jess Banuelos Nair has spent nearly three
                 decades navigating cultural transitions, personal reinvention and extraordinary periods of global
-                change, from 9/11 and the global financial crisis to COVID-19 and the rise of AI. Through her
+                change, from 9/11 to COVID-19 and the rise of AI. Through her
                 experiences, she explores how understanding our strengths, adapting with courage and crossing both
                 visible and invisible borders can help us create a life that is not only successful, but deeply
                 fulfilling.
@@ -153,6 +154,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <Praise />
 
       {/* Meet Jess */}
       <section className="bg-charcoal text-paper">
@@ -232,15 +235,6 @@ export default function Home() {
         </div>
       </section>
 
-      <Praise heading="Words from readers and leaders" />
-      {endorsements.length > 0 && (
-        <div className="shell pb-20">
-          <Link href="/book" className="btn btn-dark">
-            Read more about the book
-          </Link>
-        </div>
-      )}
-
       {/* Closing */}
       <section className="section relative overflow-hidden bg-coral text-ink">
         <Arcs className="absolute -right-40 -top-24 w-[42rem] !stroke-ink/25" />
@@ -252,9 +246,17 @@ export default function Home() {
               success means to you, <em>Thriving Across Borders</em> invites you to recognise your strengths and consider
               the possibilities beyond familiar boundaries.
             </p>
-            <Link href="/book#buy" className="btn btn-dark justify-self-start">
-              Get the book
-            </Link>
+            <div className="justify-self-start">
+              {pull && (
+                <figure className="mb-6 max-w-md">
+                  <blockquote className="text-xl font-bold leading-snug">“{pull.quote}”</blockquote>
+                  <figcaption className="mt-2 text-sm">{pull.name}</figcaption>
+                </figure>
+              )}
+              <a href="/buy" className="btn btn-dark">
+                Get the book
+              </a>
+            </div>
           </div>
         </Reveal>
       </section>

@@ -53,19 +53,25 @@ export function Figure({
 }
 
 /** Hidden until approved endorsements are added in lib/site.ts. */
-export function Praise({ heading }: { heading: string }) {
+export function Praise() {
   if (!endorsements.length) return null;
   return (
-    <section className="section bg-paper">
+    <section className="section bg-blush">
       <div className="shell">
-        <h2 className="display h-lg mb-14 max-w-3xl">{heading}</h2>
-        <div className="grid gap-10 md:grid-cols-[repeat(auto-fit,minmax(18rem,1fr))]">
+        <h2 className="mb-12">
+          <span className="block text-sm font-bold uppercase tracking-[0.2em] text-coral-deep">Praise for</span>
+          <em className="mt-2 block font-serif text-[clamp(2.2rem,4.6vw,4rem)] leading-tight">Thriving Across Borders</em>
+        </h2>
+        <div className="grid gap-6 lg:grid-cols-3">
           {endorsements.map((e, i) => (
-            <Reveal key={e.name} delay={i * 0.1}>
-              <figure className="border-t-4 border-coral pt-6">
-                <blockquote className="lead">“{e.quote}”</blockquote>
-                <figcaption className="mt-5">
-                  <strong className="block">{e.name}</strong>
+            <Reveal key={e.name} delay={i * 0.1} className="h-full">
+              <figure className="flex h-full flex-col bg-paper p-8">
+                <span aria-hidden className="font-serif text-7xl leading-[0.8] text-coral">
+                  “
+                </span>
+                <blockquote className="mt-3 grow">{e.quote}</blockquote>
+                <figcaption className="mt-7 before:mb-4 before:block before:h-0.5 before:w-10 before:bg-coral">
+                  <strong className="block uppercase">{e.name}</strong>
                   <span className="text-slate">{e.role}</span>
                 </figcaption>
               </figure>

@@ -65,7 +65,7 @@ export default function BookPage() {
             <p className="lead rise mt-8 max-w-lg text-paper/80" style={{ animationDelay: "0.5s" }}>
               A deeply personal leadership memoir about resilience, reinvention and building a life across cultures.
             </p>
-            <a href="#buy" className="btn rise mt-9" style={{ animationDelay: "0.65s" }}>
+            <a href="/buy" className="btn rise mt-9" style={{ animationDelay: "0.65s" }}>
               Get the book
             </a>
           </div>
@@ -145,7 +145,7 @@ export default function BookPage() {
         </div>
       </section>
 
-      <Praise heading="What others are saying" />
+      <Praise />
 
       <section id="buy" className="section bg-coral text-ink">
         <div className="shell grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_16rem]">
@@ -153,27 +153,23 @@ export default function BookPage() {
             <h2 className="display h-xl">Begin your journey</h2>
             <p className="lead mt-7 max-w-2xl">
               Discover <em>Thriving Across Borders</em> and explore the lessons, reflections and experiences within its
-              pages.{" "}
-              {retailers.length
-                ? "Select your preferred retailer below."
-                : "Retailer links will appear here soon. Leave your email and we will tell you where to buy it."}
+              pages.
             </p>
-            {retailers.length ? (
-              <div className="mt-9 flex flex-wrap gap-3">
-                {retailers.map((r) => (
-                  <a key={r.url} href={r.url} target="_blank" rel="noopener noreferrer" className="btn btn-dark">
-                    {r.label}
-                  </a>
-                ))}
-              </div>
-            ) : (
-              <div className="mt-9">
-                <Newsletter id="buy-list" />
-                <Link href="/contact?type=book" className="link font-bold hover:!text-paper">
-                  Ask about bulk or book club orders
-                </Link>
-              </div>
-            )}
+            <div className="mt-9 flex flex-wrap gap-3">
+              {retailers.map((r) => (
+                <a key={r.url} href={r.url} target="_blank" rel="noopener noreferrer" className="btn btn-dark">
+                  {r.label}
+                </a>
+              ))}
+            </div>
+            <div className="mt-12 max-w-2xl border-t border-ink/30 pt-8">
+              <p className="display h-md">South Africa book purchase coming soon</p>
+              <p className="mt-3 mb-5">Leave your email and we will tell you when it is available.</p>
+              <Newsletter id="buy-list" />
+              <Link href="/contact?type=book" className="link font-bold hover:!text-paper">
+                Ask about bulk or book club orders
+              </Link>
+            </div>
           </Reveal>
           <Reveal className="hidden lg:block" delay={0.15}>
             <Image

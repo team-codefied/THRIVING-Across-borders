@@ -47,9 +47,9 @@ export default function Footer() {
               </li>
             ))}
           </ul>
-          <Link href="/book#buy" className="btn mt-8">
+          <a href="/buy" className="btn mt-8">
             Get the book
-          </Link>
+          </a>
         </nav>
       </div>
 
