@@ -34,7 +34,7 @@ export const socials: { platform: "facebook" | "instagram" | "linkedin"; label: 
 /** Where contact form enquiries and new newsletter sign-ups are delivered. */
 export const contactEmail = "info@thrivingacross.com";
 
-export const amazonUrl = "https://www.amazon.com/Thriving-Across-Borders-Jessica-Banuelos/dp/1969282649?th=1";
+export const amazonUrl = "https://mybook.to/ThrivingAcrossBorders";
 
 /** Confirmed retailer links. */
 export const retailers: { label: string; url: string }[] = [{ label: "Buy on Amazon", url: amazonUrl }];
