@@ -5,7 +5,7 @@ import Book from "@/components/Book";
 import WorldRoute from "@/components/WorldRoute";
 import { Parallax, Reveal, Wipe } from "@/components/Motion";
 import { pageMeta } from "@/lib/seo";
-import { amazonUrl, endorsements, site } from "@/lib/site";
+import { endorsements, site } from "@/lib/site";
 
 export const metadata = pageMeta({
   title: `${site.name} | Author of ${site.book}`,
@@ -68,8 +68,8 @@ export default function Home() {
               and build a meaningful life in a rapidly changing world.
             </p>
             <div className="rise mt-9 flex flex-wrap gap-3" style={{ animationDelay: "0.75s" }}>
-              <a href={amazonUrl} target="_blank" rel="noopener noreferrer" className="btn">
-                Explore the book
+              <a href="/buy" className="btn">
+                Get the book
               </a>
               <Link href="/about" className="btn btn-ghost">
                 Meet Jess
@@ -148,8 +148,8 @@ export default function Home() {
                 </li>
               ))}
             </ul>
-            <a href={amazonUrl} target="_blank" rel="noopener noreferrer" className="btn btn-dark mt-8">
-              Discover the book
+            <a href="/buy" className="btn btn-dark mt-8">
+              Get the book
             </a>
           </div>
         </div>

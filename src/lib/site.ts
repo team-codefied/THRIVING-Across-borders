@@ -53,13 +53,13 @@ export const endorsements: { quote: string; name: string; role: string; pull?: b
   },
   {
     quote:
-      "An extremely inspiring and relatable read for women, global professionals and an invitation to anyone navigating change.",
+      "To the outside world, Jess often seems like a swan gliding effortlessly across water, warm, jovial and smiling. This memoir offers a glimpse of the effort beneath that composure.",
     name: "Prativa Dhal",
     role: "Senior Strategic Leader, Volvo Group, India",
     pull: true,
   },
   {
-    quote: "An extraordinary international journey… an inspiring and highly engaging read.",
+    quote: "I have seen first-hand the energy, courage and humanity she brings to leadership. In Thriving Across Borders, she brings these same qualities to the page.",
     name: "Alfons van den Heuvel",
     role: "Head of ERP Migration for ABS & Finance, ASML, Netherlands",
   },
