@@ -27,10 +27,22 @@ export async function POST(request: Request) {
   const existing = await resend.contacts.get({ email, ...audience });
   if (existing.data) return Response.json({ ok: true });
 
+  // Saving to the Resend list needs a full-access key. With a sending-only key the
+  // sign-up is still emailed to the site owner, so it is not lost.
   const created = await resend.contacts.create({ email, unsubscribed: false, ...audience });
-  if (created.error) {
-    console.error("Mailing list:", created.error);
-    return fail("We could not add you just now. Please try again later.", 502);
+  if (created.error) console.warn("Mailing list: not saved in Resend:", created.error);
+
+  // Tell the site owner about the new subscriber.
+  const notice = await resend.emails.send({
+    from: CONTACT_FROM_EMAIL,
+    to: process.env.CONTACT_TO_EMAIL || contactEmail,
+    subject: "New newsletter sign-up",
+    text: `${email} joined the ${site.book} mailing list.`,
+  });
+  if (notice.error) {
+    console.error("Sign-up notice:", notice.error);
+    // Neither saved nor sent to anyone: say so rather than pretend it worked.
+    if (created.error) return fail("We could not add you just now. Please try again later.", 502);
   }
 
   const welcome = await resend.emails.send({
@@ -49,15 +61,6 @@ export async function POST(request: Request) {
     replyTo: process.env.CONTACT_TO_EMAIL || contactEmail,
   });
   if (welcome.error) console.error("Welcome email:", welcome.error);
-
-  // Tell the site owner about the new subscriber.
-  const notice = await resend.emails.send({
-    from: CONTACT_FROM_EMAIL,
-    to: process.env.CONTACT_TO_EMAIL || contactEmail,
-    subject: "New newsletter sign-up",
-    text: `${email} joined the ${site.book} mailing list.`,
-  });
-  if (notice.error) console.error("Sign-up notice:", notice.error);
 
   return Response.json({ ok: true });
 }
